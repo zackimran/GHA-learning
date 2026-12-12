@@ -1,0 +1,8 @@
+name: push event
+on: push
+jobs:
+  steps:
+    runs-on: ubuntu-latest
+    steps:
+      - name: push event trigger
+        run: echo "push event trigger"
