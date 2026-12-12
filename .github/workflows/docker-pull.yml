@@ -13,7 +13,7 @@ jobs:
           ref: main
           token: ${{ secrets.PAT_TOKEN }}
       - name: Display github username 
-        run: echo "Authenticated GitHub user: $USERNAME_GITHUB"
+        run: echo "Authenticated GitHub user $USERNAME_GITHUB"
         env:
           USERNAME_GITHUB: ${{ secrets.USERNAME_GITHUB }}
 
