@@ -3,6 +3,11 @@ on:
   push:
     branches:
       - main
+      - develop
+      - 'release/**'
+  pull_request:
+    branches:
+      - main
 jobs:
   steps:
     runs-on: ubuntu-latest
