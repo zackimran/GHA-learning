@@ -1,5 +1,8 @@
 name: push event
-on: push
+on: 
+  push:
+    branches:
+      - main
 jobs:
   steps:
     runs-on: ubuntu-latest
