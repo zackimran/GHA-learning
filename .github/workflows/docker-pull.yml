@@ -1,6 +1,26 @@
 name: pull docker image from docker hub registry
 on: workflow_dispatch
 jobs:
+  Build-github-repo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout-github-repo code
+        uses: actions/checkout@v7
+        with:
+          repository: zackimran/private-app
+          ref: main
+          token: ${{ secrets.PAT_TOKEN }}
+      - name: Display github username 
+        run: echo "Authenticated GitHub user: $USERNAME_GITHUB"
+        env:
+          USERNAME_GITHUB: ${{ secrets.USERNAME_GITHUB }}
+
+      - name: verify cloned repo
+        run: |
+          pwd
+          ls -la
+          ls -la private-app
+      
   docker-pull:
     runs-on: ubuntu-latest
     steps:
