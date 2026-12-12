@@ -1,3 +1,5 @@
+
+## Added comments
 name: pull docker image from docker hub registry
 on: workflow_dispatch
 jobs:
