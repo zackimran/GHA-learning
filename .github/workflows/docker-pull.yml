@@ -9,7 +9,7 @@ jobs:
       - name: checkout-github-repo code
         uses: actions/checkout@v7
         with:
-          repository: zackimran/private-app
+          repository: zackimran/GHA-learning
           ref: main
           token: ${{ secrets.PAT_TOKEN }}
       - name: Display github username 
@@ -21,7 +21,7 @@ jobs:
         run: |
           pwd
           ls -la
-          ls -la private-app
+          ls -la GHA-learning
       
   docker-pull:
     runs-on: ubuntu-latest
