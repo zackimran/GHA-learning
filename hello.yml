@@ -1,0 +1,8 @@
+name: print varianle name
+on: workflow_dispatch
+jobs:
+  print_var:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print name from variable
+        run: echo "Hello from ${{ vars.MY_NAME }}"
