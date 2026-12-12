@@ -6,12 +6,18 @@ jobs:
   Build-github-repo:
     runs-on: ubuntu-latest
     steps:
-      - name: checkout-github-repo code
+      - name: checkout main repository
+        uses: actions/checkout@v7
+
+      - name: Checkout Private Repository
         uses: actions/checkout@v7
         with:
           repository: zackimran/GHA-learning
           ref: main
           token: ${{ secrets.PAT_TOKEN }}
+          path: GHA-learning
+
+
       - name: Display github username 
         run: echo "Authenticated GitHub user $USERNAME_GITHUB"
         env:
