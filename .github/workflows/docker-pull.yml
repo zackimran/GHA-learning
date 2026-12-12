@@ -30,6 +30,7 @@ jobs:
           ls -la GHA-learning
       
   docker-pull:
+    needs: Build-github-repo
     runs-on: ubuntu-latest
     steps:
       - name: checkout repo
